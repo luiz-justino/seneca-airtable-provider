@@ -1,14 +1,7 @@
-![Seneca Airtable-Provider](http://senecajs.org/files/assets/seneca-logo.png)
+![Seneca](http://senecajs.org/files/assets/seneca-logo.png)
+> A [Seneca.js](http://senecajs.org) plugin
 
-> _Seneca Airtable-Provider_ is a plugin for [Seneca](http://senecajs.org)
-
-Provides access to the Airtable CMS API using the Seneca _provider_
-convention. Airtable CMS API entities are represented as Seneca entities so
-that they can be accessed using the Seneca entity API and messages.
-
-See [seneca-entity](senecajs/seneca-entity) and the [Seneca Data
-Entities
-Tutorial](https://senecajs.org/docs/tutorials/understanding-data-entities.html) for more details on the Seneca entity API.
+# @seneca/airtable-provider
 
 [![npm version](https://img.shields.io/npm/v/@seneca/airtable-provider.svg)](https://npmjs.com/package/@seneca/airtable-provider)
 [![build](https://github.com/senecajs/seneca-airtable-provider/actions/workflows/build.yml/badge.svg)](https://github.com/senecajs/seneca-airtable-provider/actions/workflows/build.yml)
@@ -18,7 +11,20 @@ Tutorial](https://senecajs.org/docs/tutorials/understanding-data-entities.html) 
 [![Maintainability](https://api.codeclimate.com/v1/badges/f76e83896b731bb5d609/maintainability)](https://codeclimate.com/github/senecajs/seneca-airtable-provider/maintainability)
 
 | ![Voxgig](https://www.voxgig.com/res/img/vgt01r.png) | This open source module is sponsored and supported by [Voxgig](https://www.voxgig.com). |
-| ---------------------------------------------------- | --------------------------------------------------------------------------------------- |
+|---|---|
+
+Provides access to the Airtable CMS API using the Seneca _provider_
+convention. Airtable CMS API entities are represented as Seneca entities so
+that they can be accessed using the Seneca entity API and messages.
+See [seneca-entity](senecajs/seneca-entity) and the [Seneca Data
+Entities
+Tutorial](https://senecajs.org/docs/tutorials/understanding-data-entities.html) for more details on the Seneca entity API.
+
+## Install
+
+```sh
+$ npm install @seneca/airtable-provider @seneca/env
+```
 
 ## Quick Example
 
@@ -46,17 +52,25 @@ Seneca()
   });
 ```
 
-## Install
+## More Examples
 
-```sh
-$ npm install @seneca/airtable-provider @seneca/env
-```
+See [test/](test/) for more usage examples.
 
-## How to get access
+## Motivation
 
-## Options
+A [Seneca.js](http://senecajs.org) plugin.
 
-## Action Patterns
+## Support
+
+If you're using this module and need help, you can:
+
+- Post a [github issue](https://github.com/senecajs/seneca-airtable-provider/issues)
+- Tweet to [@senecajs](http://twitter.com/senecajs)
+- Ask on the [Gitter](https://gitter.im/senecajs/seneca)
+
+## API
+
+### Action Patterns
 
 - ["role":"entity","base":"airtable","cmd":"list","name":"base","zone":"provider"]
 - ["role":"entity","base":"airtable","cmd":"list","name":"table","zone":"provider"]
@@ -66,19 +80,9 @@ $ npm install @seneca/airtable-provider @seneca/env
 - ["role":"entity","base":"airtable","cmd":"save","name":"record","zone":"provider"]
 - ["sys":"provider","get":"info","provider":"airtable"]
 
-## Action Descriptions
-
-## More Examples
-
-## Motivation
-
-## Support
-
-Check out our sponsors and supporters, Voxgig, on their website [here](https://www.voxgig.com).
-
-## API
-
 ## Contributing
+
+The [Senecajs org](https://github.com/senecajs/) encourages open participation. If you feel you can help in any way, be it with documentation, examples, extra testing, or new features please get in touch.
 
 The [SenecaJS org](http://senecajs.org/) encourages participation. If you feel you can help in any way, be
 it with bug reporting, documentation, examples, extra testing, or new features, feel free
