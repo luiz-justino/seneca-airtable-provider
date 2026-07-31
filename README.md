@@ -3,6 +3,7 @@
 
 # @seneca/airtable-provider
 
+[![npm version](https://img.shields.io/npm/v/@seneca/airtable-provider.svg)](https://npmjs.com/package/@seneca/airtable-provider)
 [![build](https://github.com/senecajs/seneca-airtable-provider/actions/workflows/build.yml/badge.svg)](https://github.com/senecajs/seneca-airtable-provider/actions/workflows/build.yml)
 [![Coverage Status](https://coveralls.io/repos/github/senecajs/seneca-airtable-provider/badge.svg?branch=main)](https://coveralls.io/github/senecajs/seneca-airtable-provider?branch=main)
 [![Known Vulnerabilities](https://snyk.io/test/github/senecajs/seneca-airtable-provider/badge.svg)](https://snyk.io/test/github/senecajs/seneca-airtable-provider)
